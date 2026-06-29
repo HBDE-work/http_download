@@ -1,0 +1,14 @@
+[package]
+name = "http_download"
+version = "0.1.1"
+edition = "2024"
+description = "Very Basic parallel Download Library for CLI Applications"
+readme = "readme.md"
+repository = "https://github.com/HBDE-work/http_download/tree/master"
+license = "GPL-2.0"
+keywords = ["download", "downloader"]
+include = ["src/**", "LICENSE", "./readme.md"]
+
+[dependencies]
+indicatif = "0.18.4"
+ureq = { version = "3.3", features = ["platform-verifier"] }
